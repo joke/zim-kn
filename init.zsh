@@ -1,7 +1,6 @@
-((${+commands[kn]} || ${+commands[asdf]} && ${+functions[_direnv_hook]})) && () {
+((${+commands[kn]})) && () {
 
-  local command=${commands[kn]:-"$(${commands[asdf]} which kn 2>/dev/null)"}
-  [[ -z $command ]] && return 1
+  local command=${commands[kn]}
 
   local compfile=$1/functions/_kn
   if [[ ! -e $compfile || $compfile -ot $command ]]; then
