@@ -1,5 +1,22 @@
 # Changelog
 
+## [2.0.0](https://github.com/joke/zim-kn/compare/v1.1.4...v2.0.0) (2026-12-23)
+
+
+### ⚠ BREAKING CHANGES
+
+* the module now loads only if the tool is on PATH when the shell starts. Setups that rely on asdf with direnv, without asdf shims on PATH, no longer get completions or init scripts.
+
+### Features
+
+* remove the asdf fallback ([94c04c1](https://github.com/joke/zim-kn/commit/94c04c1745e8f9d82e96844b3157eed20e317b11))
+
+
+### Bug Fixes
+
+* regenerate cached files reliably ([d0083fc](https://github.com/joke/zim-kn/commit/d0083fc017cc2db5ab4318793f9e5ff79756ac01))
+* skip dotfiles in the zsh hooks ([8838ef4](https://github.com/joke/zim-kn/commit/8838ef4666f2d635eaf1e96d9f40b62a065ff496))
+
 ## [1.1.4](https://github.com/joke/zim-kn/compare/v1.1.3...v1.1.4) (2023-03-12)
 
 
